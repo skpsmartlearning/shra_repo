@@ -1,0 +1,39 @@
+<<<<<<< HEAD
+This the new file been added on June 7/2026
+=======
+This the new file been added on June 7
+New changes added
+>>>>>>> ab457a86e6cfcbe64a4289cf7f0efd4318d766aa
+
+
+
+Noona/cuirs
+Data---MonogoDB----jsonformat
+
+SQl table--for Power bi
+
+data warehouse of clous is synapse
+Azure synapse analyticss/Synase uses severless 
+(Formrer SQL Warehouse)
+---allthe services in one like Adf,blob,adls,Asql,powerbi
+it helps for  montionoring and managing
+Synpase(SQL pool) 10mb charges even if u used 8mb
+dedicadted pool ---created using cc
+
+fabric replica of synapse
+
+snowflake a---database
+
+
+
+Synapse Servless SQLpool use distribtedquery egine so  we use it as data warehouse
+
+
+Types of distributon
+
+1.Hash 
+2.Roundrobin
+3.replicaate
+
+
+
